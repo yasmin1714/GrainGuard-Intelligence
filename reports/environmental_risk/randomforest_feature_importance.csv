@@ -1,0 +1,10 @@
+feature,importance
+humidity,0.2533471194140602
+mq135_response,0.23939090361747226
+humidity_rolling_mean,0.2322194543377292
+mq135_response_rolling_mean,0.20828888955646552
+temperature_rolling_mean,0.03922557221498943
+temperature,0.02739744081703289
+humidity_delta,5.443607502123424e-05
+temperature_delta,5.282712170209868e-05
+mq135_response_delta,2.335684552725079e-05

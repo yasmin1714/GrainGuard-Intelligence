@@ -1,0 +1,38 @@
+{
+    "random_state": 42,
+    "training_scenarios": [
+        "SCENARIO_002",
+        "SCENARIO_003",
+        "SCENARIO_004",
+        "SCENARIO_005",
+        "SCENARIO_006",
+        "SCENARIO_007",
+        "SCENARIO_009",
+        "SCENARIO_010",
+        "SCENARIO_011",
+        "SCENARIO_012",
+        "SCENARIO_013",
+        "SCENARIO_016",
+        "SCENARIO_017",
+        "SCENARIO_018",
+        "SCENARIO_019",
+        "SCENARIO_020",
+        "SCENARIO_022",
+        "SCENARIO_023",
+        "SCENARIO_024",
+        "SCENARIO_025",
+        "SCENARIO_026",
+        "SCENARIO_028",
+        "SCENARIO_029",
+        "SCENARIO_030"
+    ],
+    "testing_scenarios": [
+        "SCENARIO_001",
+        "SCENARIO_008",
+        "SCENARIO_014",
+        "SCENARIO_015",
+        "SCENARIO_021",
+        "SCENARIO_027"
+    ],
+    "split_method": "scenario-wise, 2 test scenarios per class"
+}
