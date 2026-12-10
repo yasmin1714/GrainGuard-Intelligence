@@ -4,6 +4,8 @@
 
 GrainGuard Intelligence is an end-to-end IoT and machine learning surveillance platform designed for early environmental anomaly detection in stored grain facilities. It combines a 3-node ESP32 + DHT11 + MQ135 hardware prototype, Blynk IoT Cloud telemetry, node-wise Isolation Forest anomaly detection, and an interactive 3D Digital Twin dashboard built with Streamlit and Plotly.
 
+***Live Demo*** : https://www.youtube.com/shorts/S6Bl53s6W_I
+
 ---
 
 ## Key Features
