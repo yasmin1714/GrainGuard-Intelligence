@@ -173,7 +173,7 @@ streamlit run dashboard/app.py
 
 ## Project Team
 
-- **Faculty Guide:** Dr. Vandana Sharma (Department of School of Sciences, CHRIST (Deemed to be University), Bangalore)
+- **Faculty Guide:** Dr. Vandana Sharma (Department of School of Sciences, CHRIST (Deemed to be University), Delhi NCR)
 - **Team Members:**
   - Arpan Maiti (`25225006`)
   - Morgan John (`25225014`)
