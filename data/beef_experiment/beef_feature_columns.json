@@ -1,0 +1,14 @@
+[
+    "Temperature",
+    "Humidity",
+    "Mq-2",
+    "Mq-3",
+    "Mq-4",
+    "Mq-5",
+    "Mq-135",
+    "Mq-136",
+    "Mq-137",
+    "Mq-138",
+    "temperature_zero_flag",
+    "humidity_zero_flag"
+]

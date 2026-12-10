@@ -1,0 +1,4 @@
+node_id,record_count,enough_readings,temperature_min,temperature_max,temperature_mean,temperature_std,temperature_unique,humidity_min,humidity_max,humidity_mean,humidity_std,humidity_unique,mq135_raw_min,mq135_raw_max,mq135_raw_mean,mq135_raw_std,mq135_raw_unique,mq135_voltage_min,mq135_voltage_max,mq135_voltage_mean,mq135_voltage_std,mq135_voltage_unique,has_sensor_variation,node_status
+NODE_01,9,False,22.2,22.2,22.2,0.0,1,54.0,54.0,54.0,0.0,1,2685,2685,2685.0,0.0,1,2.164,2.164,2.164,0.0,1,False,INSUFFICIENT_DATA
+NODE_02,9,False,22.2,22.2,22.2,0.0,1,52.0,52.0,52.0,0.0,1,2199,2199,2199.0,0.0,1,1.772,1.772,1.772,0.0,1,False,INSUFFICIENT_DATA
+NODE_03,9,False,22.6,22.6,22.6,0.0,1,48.0,48.0,48.0,0.0,1,1629,1629,1629.0,0.0,1,1.313,1.313,1.313,0.0,1,False,INSUFFICIENT_DATA

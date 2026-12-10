@@ -1,0 +1,40 @@
+{
+    "project": "IoT-Fungal Warehouse Monitoring",
+    "original_records": 27,
+    "final_records": 27,
+    "removed_records": 0,
+    "missing_values_before": {
+        "timestamp": 0,
+        "node_id": 0,
+        "temperature": 0,
+        "humidity": 0,
+        "mq135_raw": 0,
+        "mq135_voltage": 0,
+        "blynk_node_id": 0
+    },
+    "duplicates_removed": 0,
+    "invalid_sensor_readings": {
+        "temperature": 0,
+        "humidity": 0,
+        "mq135_raw": 0,
+        "mq135_voltage": 0
+    },
+    "number_of_nodes": 3,
+    "node_distribution": {
+        "NODE_01": 9,
+        "NODE_02": 9,
+        "NODE_03": 9
+    },
+    "sensor_columns": [
+        "temperature",
+        "humidity",
+        "mq135_raw",
+        "mq135_voltage"
+    ],
+    "preserved_identity_columns": [
+        "node_id",
+        "blynk_node_id"
+    ],
+    "feature_scaling": "Not applied",
+    "timestamp_timezone": "UTC"
+}

@@ -1,0 +1,57 @@
+BEEF FRESHNESS CLASSIFICATION
+FEATURE IMPORTANCE AND SHAP ANALYSIS
+=================================================================
+
+Dataset records: 20815
+Training records: 16652
+Test records: 4163
+SHAP sample size: 500
+Number of features: 12
+Number of classes: 4
+
+TOP XGBOOST FEATURE
+----------------------------------------
+Mq-135
+
+TOP GLOBAL SHAP FEATURE
+----------------------------------------
+Mq-135
+
+XGBOOST FEATURE IMPORTANCE RANKING
+----------------------------------------
+              feature  importance
+               Mq-135    0.483827
+                 Mq-5    0.128173
+                 Mq-4    0.098589
+               Mq-136    0.073949
+          Temperature    0.063315
+                 Mq-3    0.044723
+               Mq-138    0.042551
+                 Mq-2    0.033608
+             Humidity    0.025320
+               Mq-137    0.005945
+temperature_zero_flag    0.000000
+   humidity_zero_flag    0.000000
+
+GLOBAL SHAP IMPORTANCE RANKING
+----------------------------------------
+              feature  mean_absolute_shap_value
+               Mq-135                  2.555378
+                 Mq-5                  0.969159
+                 Mq-4                  0.802316
+          Temperature                  0.397866
+               Mq-138                  0.386358
+                 Mq-3                  0.361681
+             Humidity                  0.333464
+                 Mq-2                  0.304284
+               Mq-137                  0.278487
+               Mq-136                  0.205781
+temperature_zero_flag                  0.000000
+   humidity_zero_flag                  0.000000
+
+INTERPRETATION NOTES
+----------------------------------------
+XGBoost feature importance indicates how the fitted model uses features for its predictions.
+Mean absolute SHAP values summarize the magnitude of feature contributions across samples and class outputs.
+Positive and negative SHAP values indicate the direction of contribution relative to the corresponding class output.
+These results describe beef freshness classification only. They must not be interpreted as warehouse fungal-risk detection.

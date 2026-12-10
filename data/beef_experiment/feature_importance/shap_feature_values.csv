@@ -1,0 +1,2 @@
+analysis,Temperature,Humidity,Mq-2,Mq-3,Mq-4,Mq-5,Mq-135,Mq-136,Mq-137,Mq-138,temperature_zero_flag,humidity_zero_flag
+Mean absolute SHAP value across classes,0.39786586,0.3334636,0.30428404,0.36168078,0.8023156,0.9691589,2.5553777,0.20578052,0.2784868,0.38635752,0.0,0.0

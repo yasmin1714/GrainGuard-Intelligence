@@ -1,0 +1,25 @@
+{
+    "real_inference_allowed": false,
+    "model_features": [
+        "temperature",
+        "humidity",
+        "mq135_response",
+        "temperature_delta",
+        "humidity_delta",
+        "mq135_response_delta",
+        "temperature_rolling_mean",
+        "humidity_rolling_mean",
+        "mq135_response_rolling_mean"
+    ],
+    "available_real_sensor_columns": [
+        "temperature",
+        "humidity",
+        "mq135_raw",
+        "mq135_voltage"
+    ],
+    "mq135_scale_compatible": false,
+    "reasons": [
+        "Synthetic mq135_response has not been calibrated against the physical ESP32 MQ135 measurements.",
+        "The nine model features, including rolling means and temporal deltas, require a validated real-data feature-generation procedure."
+    ]
+}

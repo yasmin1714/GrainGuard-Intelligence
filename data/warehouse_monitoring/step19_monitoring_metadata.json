@@ -1,0 +1,63 @@
+{
+    "project": "IoT-Fungal Warehouse Monitoring",
+    "generated_at": "2026-12-10T02:18:55.285247+00:00",
+    "input_records": 27,
+    "clean_records": 27,
+    "removed_records": 0,
+    "number_of_nodes": 3,
+    "expected_interval_seconds": 60,
+    "minimum_readings_required": 20,
+    "missing_sensor_values": 0,
+    "invalid_sensor_values": 0,
+    "duplicate_node_timestamp_records": 0,
+    "node_status": [
+        {
+            "node_id": "NODE_01",
+            "records": 9,
+            "temperature_unique": 1,
+            "humidity_unique": 1,
+            "mq135_raw_unique": 1,
+            "mq135_voltage_unique": 1,
+            "missing_sensor_values": 0,
+            "duplicate_records": 0,
+            "median_interval_seconds": 60.0,
+            "maximum_gap_seconds": 143.0,
+            "gaps_over_2min": 1,
+            "collection_status": "INSUFFICIENT_DATA",
+            "variation_status": "NO_VARIATION_OBSERVED"
+        },
+        {
+            "node_id": "NODE_02",
+            "records": 9,
+            "temperature_unique": 1,
+            "humidity_unique": 1,
+            "mq135_raw_unique": 1,
+            "mq135_voltage_unique": 1,
+            "missing_sensor_values": 0,
+            "duplicate_records": 0,
+            "median_interval_seconds": 60.0,
+            "maximum_gap_seconds": 143.0,
+            "gaps_over_2min": 1,
+            "collection_status": "INSUFFICIENT_DATA",
+            "variation_status": "NO_VARIATION_OBSERVED"
+        },
+        {
+            "node_id": "NODE_03",
+            "records": 9,
+            "temperature_unique": 1,
+            "humidity_unique": 1,
+            "mq135_raw_unique": 1,
+            "mq135_voltage_unique": 1,
+            "missing_sensor_values": 0,
+            "duplicate_records": 0,
+            "median_interval_seconds": 60.0,
+            "maximum_gap_seconds": 142.0,
+            "gaps_over_2min": 1,
+            "collection_status": "INSUFFICIENT_DATA",
+            "variation_status": "NO_VARIATION_OBSERVED"
+        }
+    ],
+    "fungal_prediction_performed": false,
+    "mq135_calibration_performed": false,
+    "interpretation": "This pipeline monitors real ESP32 data quality and node-level collection. It does not diagnose fungal growth."
+}

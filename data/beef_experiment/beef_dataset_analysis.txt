@@ -1,0 +1,47 @@
+BEEF E-NOSE DATASET ANALYSIS
+============================================================
+
+Records: 20815
+Columns: 14
+Duplicate rows: 0
+
+CLASS DISTRIBUTION
+class  record_count  percentage
+    1          2940       14.12
+    2          2268       10.90
+    3          2292       11.01
+    4         13315       63.97
+
+MISSING VALUES
+     column  missing_count  missing_percentage
+      sl no              0                 0.0
+    minutes              0                 0.0
+Temperature              0                 0.0
+   Humidity              0                 0.0
+       Mq-2              0                 0.0
+       Mq-3              0                 0.0
+       Mq-4              0                 0.0
+       Mq-5              0                 0.0
+     Mq-135              0                 0.0
+     Mq-136              0                 0.0
+     Mq-137              0                 0.0
+     Mq-138              0                 0.0
+      class              0                 0.0
+        tvc              0                 0.0
+
+POTENTIAL SENSOR FEATURES
+Temperature
+Humidity
+Mq-2
+Mq-3
+Mq-4
+Mq-5
+Mq-135
+Mq-136
+Mq-137
+Mq-138
+
+TARGET LEAKAGE PRECAUTION
+Exclude class and TVC from model inputs. TVC is related to the class definition.
+
+This dataset is used for beef freshness classification, not fungal-risk estimation.

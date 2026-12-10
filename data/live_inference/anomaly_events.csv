@@ -1,0 +1,2 @@
+timestamp,node_id,temperature,humidity,mq135_raw,classification,anomaly_score,model
+2026-12-10 04:25:26+00:00,NODE_01,21.8,53.0,1755.0,ANOMALY,-0.1060801353381494,Isolation Forest

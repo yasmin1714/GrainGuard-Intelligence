@@ -1,0 +1,4 @@
+node_id,record_count,missing_sensor_values,duplicate_records,temperature_unique,temperature_std,temperature_missing,humidity_unique,humidity_std,humidity_missing,mq135_raw_unique,mq135_raw_std,mq135_raw_missing,mq135_voltage_unique,mq135_voltage_std,mq135_voltage_missing,available_features,varying_features,node_status
+NODE_01,9,0,0,1,0.0,0,1,0.0,0,1,0.0,0,1,0.0,0,4,0,INSUFFICIENT_DATA
+NODE_02,9,0,0,1,0.0,0,1,0.0,0,1,0.0,0,1,0.0,0,4,0,INSUFFICIENT_DATA
+NODE_03,9,0,0,1,0.0,0,1,0.0,0,1,0.0,0,1,0.0,0,4,0,INSUFFICIENT_DATA

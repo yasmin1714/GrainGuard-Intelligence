@@ -1,0 +1,54 @@
+IOT-FUNGAL UNIFIED INFERENCE REPORT
+=================================================================
+Generated: 2026-12-09T16:29:46.116264+00:00
+
+1. DATASET SUMMARY
+-----------------------------------------------------------------
+Real warehouse records: 27
+Real warehouse nodes: 3
+Synthetic records: 7200
+Synthetic scenarios: 30
+
+2. NODE HEALTH
+-----------------------------------------------------------------
+NODE_01: INSUFFICIENT_DATA
+Records: 9
+Varying features: 0
+NODE_02: INSUFFICIENT_DATA
+Records: 9
+Varying features: 0
+NODE_03: INSUFFICIENT_DATA
+Records: 9
+Varying features: 0
+
+3. COLLECTION QUALITY
+-----------------------------------------------------------------
+node_id  median_interval_seconds  maximum_gap_seconds  gaps_over_2min
+NODE_01                     60.0                143.0               1
+NODE_02                     60.0                143.0               1
+NODE_03                     60.0                142.0               1
+
+4. REAL ENVIRONMENTAL INFERENCE
+-----------------------------------------------------------------
+Status: BLOCKED
+- Synthetic mq135_response has not been calibrated against the physical ESP32 MQ135 measurements.
+- The nine model features, including rolling means and temporal deltas, require a validated real-data feature-generation procedure.
+
+5. PROJECT COMPONENTS
+-----------------------------------------------------------------
+Synthetic environmental risk classification:
+Model trained and synthetic inference verified.
+
+Real ESP32 node health:
+Data quality and collection monitoring completed.
+
+Public e-nose datasets:
+Kept as separate sensor-response/freshness analyses.
+
+6. RESEARCH LIMITATIONS
+-----------------------------------------------------------------
+Synthetic predictions are not confirmed fungal diagnoses.
+Real ESP32 environmental-risk inference is disabled.
+Similar node readings may reflect similar test conditions.
+No real node anomaly model was fitted.
+Public beef freshness labels are not fungal-risk labels.

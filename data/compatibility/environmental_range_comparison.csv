@@ -1,0 +1,3 @@
+feature,warehouse_min,warehouse_max,synthetic_min,synthetic_max,range_overlap
+temperature,22.2,22.6,19.30117703918351,34.43168660534564,OVERLAP
+humidity,48.0,54.0,28.198554454616545,92.53861562195053,OVERLAP

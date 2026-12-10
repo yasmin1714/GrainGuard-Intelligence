@@ -1,0 +1,4 @@
+node_id,total_records,evaluated_records,normal_readings,anomaly_readings,anomaly_percentage,average_anomaly_score,minimum_anomaly_score,maximum_anomaly_score,evaluation_status
+NODE_01,9,0,0,0,,,,,NOT_EVALUATED
+NODE_02,9,0,0,0,,,,,NOT_EVALUATED
+NODE_03,9,0,0,0,,,,,NOT_EVALUATED

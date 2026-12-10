@@ -1,0 +1,25 @@
+STEP 18 - BEEF FRESHNESS MODEL EVALUATION
+=================================================================
+
+Dataset records: 20815
+Features: 12
+Random state: 42
+Test size: 0.2
+
+EVALUATION METHODS
+----------------------------------------
+1. Random stratified split: preserves class proportions.
+2. Chronological holdout: trains on earlier minute values and tests on later minute values.
+
+LIMITATIONS
+----------------------------------------
+The dataset does not provide a confirmed sample/session identifier for group-based validation.
+The chronological split is a time-based diagnostic and does not guarantee independent beef samples.
+The minutes column is used only for splitting, not as a model input.
+TVC and sl no are excluded from model inputs.
+This experiment predicts beef freshness classes only. It does not predict fungal risk in warehouse grains.
+
+RESULTS
+----------------------------------------
+       evaluation  train_records  test_records  accuracy  balanced_accuracy  macro_f1  weighted_f1
+Random Stratified          16652          4163  0.997117           0.996273  0.995608     0.997122

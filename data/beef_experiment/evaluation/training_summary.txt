@@ -1,0 +1,18 @@
+BEEF FRESHNESS CLASSIFICATION - TRAINING SUMMARY
+=================================================================
+
+Training records: 16652
+Testing records: 4163
+Number of features: 12
+
+MODEL COMPARISON
+              model  accuracy  balanced_accuracy  macro_f1  weighted_f1
+            XGBoost  0.997117           0.996273  0.995608     0.997122
+      Random Forest  0.996397           0.992827  0.994610     0.996387
+Logistic Regression  0.983425           0.986068  0.975215     0.983778
+
+Best model: XGBoost
+Best macro F1: 0.9956
+
+This experiment predicts beef freshness classes only.
+It does not estimate fungal risk in warehouse grains.

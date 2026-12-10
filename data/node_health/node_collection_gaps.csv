@@ -1,0 +1,4 @@
+node_id,timestamp_count,median_interval_seconds,maximum_gap_seconds,gap_count_over_2min
+NODE_01,9,60.0,143.0,1
+NODE_02,9,60.0,143.0,1
+NODE_03,9,60.0,142.0,1

@@ -1,0 +1,13 @@
+node_id,feature,records,mean,std,min,max,unique_values,zero_variance
+NODE_01,temperature,9,22.2,0.0,22.2,22.2,1,True
+NODE_01,humidity,9,54.0,0.0,54.0,54.0,1,True
+NODE_01,mq135_raw,9,2685.0,0.0,2685.0,2685.0,1,True
+NODE_01,mq135_voltage,9,2.164,0.0,2.164,2.164,1,True
+NODE_02,temperature,9,22.2,0.0,22.2,22.2,1,True
+NODE_02,humidity,9,52.0,0.0,52.0,52.0,1,True
+NODE_02,mq135_raw,9,2199.0,0.0,2199.0,2199.0,1,True
+NODE_02,mq135_voltage,9,1.772,0.0,1.772,1.772,1,True
+NODE_03,temperature,9,22.6,0.0,22.6,22.6,1,True
+NODE_03,humidity,9,48.0,0.0,48.0,48.0,1,True
+NODE_03,mq135_raw,9,1629.0,0.0,1629.0,1629.0,1,True
+NODE_03,mq135_voltage,9,1.313,0.0,1.313,1.313,1,True

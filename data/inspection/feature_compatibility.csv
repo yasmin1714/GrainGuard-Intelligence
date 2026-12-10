@@ -1,0 +1,62 @@
+source,file,temperature_available,humidity_available,mq135_available,time_available,label_available,tvc_available,time_suitable
+REAL_WAREHOUSE,data\warehouse_sensor_data.csv,True,True,True,True,False,False,True
+BEEF_ENOSE,data\raw\beef_enose\beef_quality_4classes.csv,True,True,True,True,True,True,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\AppleBanana.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\AppleBananaMandarin.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\AppleBananaTomato.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\AppleMandarin.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\AppleTomato.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Banana D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Banana D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Banana D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Banana D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Banana D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\BananaMandarin.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Blueberry D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Blueberry D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Blueberry D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Blueberry D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Blueberry D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Grape D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Grape D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Grape D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Grape D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Grape D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Green Apple D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Green Apple D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Green apple D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Green Apple D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Green Apple D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Kiwi D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Kiwi D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Kiwi D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Kiwi D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Kiwi D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Mandarin.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Mushroom D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Mushroom D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\mushroom D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Mushroom D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Mushroom D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Pear D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Pear D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Pear D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Pear D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Pear D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Red Apple D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Red Apple D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Red apple D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Red Apple D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Red Apple D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Strawberry D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Strawberry D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Strawberry D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Strawberry D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Strawberry D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Tomato D1.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Tomato D2.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Tomato D3.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\Tomato D4.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\tomato D5.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\TomatoBanana.csv,False,False,True,True,False,False,True
+FOOD_FRESHNESS,data\raw\food_freshness\AllSmaples-Report\TomatoMandarin.csv,False,False,True,True,False,False,True

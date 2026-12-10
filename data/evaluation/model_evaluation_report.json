@@ -1,0 +1,126 @@
+{
+    "project": "IoT-Fungal Warehouse Monitoring",
+    "evaluation_type": "Unsupervised anomaly detection evaluation",
+    "algorithm": "Isolation Forest",
+    "approach": "Independent node-wise anomaly detection",
+    "generated_at": "2026-12-09T13:18:48.465645+00:00",
+    "dataset": {
+        "total_records": 27,
+        "number_of_nodes": 3,
+        "evaluated_records": 0,
+        "total_anomalies": 0
+    },
+    "training_readiness": {
+        "minimum_samples_per_node": 20,
+        "ready_nodes": 0,
+        "total_nodes": 3,
+        "node_details": {
+            "NODE_01": {
+                "records": 9,
+                "required_records": 20,
+                "sufficient_samples": false,
+                "varying_sensor_features": [],
+                "sufficient_variation": false,
+                "ready_for_training": false
+            },
+            "NODE_02": {
+                "records": 9,
+                "required_records": 20,
+                "sufficient_samples": false,
+                "varying_sensor_features": [],
+                "sufficient_variation": false,
+                "ready_for_training": false
+            },
+            "NODE_03": {
+                "records": 9,
+                "required_records": 20,
+                "sufficient_samples": false,
+                "varying_sensor_features": [],
+                "sufficient_variation": false,
+                "ready_for_training": false
+            }
+        }
+    },
+    "node_evaluation": [
+        {
+            "node_id": "NODE_01",
+            "total_records": 9,
+            "evaluated_records": 0,
+            "normal_readings": 0,
+            "anomaly_readings": 0,
+            "anomaly_percentage": null,
+            "average_anomaly_score": null,
+            "minimum_anomaly_score": null,
+            "maximum_anomaly_score": null,
+            "evaluation_status": "NOT_EVALUATED",
+            "status_distribution": {
+                "NOT_EVALUATED": 9
+            }
+        },
+        {
+            "node_id": "NODE_02",
+            "total_records": 9,
+            "evaluated_records": 0,
+            "normal_readings": 0,
+            "anomaly_readings": 0,
+            "anomaly_percentage": null,
+            "average_anomaly_score": null,
+            "minimum_anomaly_score": null,
+            "maximum_anomaly_score": null,
+            "evaluation_status": "NOT_EVALUATED",
+            "status_distribution": {
+                "NOT_EVALUATED": 9
+            }
+        },
+        {
+            "node_id": "NODE_03",
+            "total_records": 9,
+            "evaluated_records": 0,
+            "normal_readings": 0,
+            "anomaly_readings": 0,
+            "anomaly_percentage": null,
+            "average_anomaly_score": null,
+            "minimum_anomaly_score": null,
+            "maximum_anomaly_score": null,
+            "evaluation_status": "NOT_EVALUATED",
+            "status_distribution": {
+                "NOT_EVALUATED": 9
+            }
+        }
+    ],
+    "anomaly_score_analysis": {
+        "available": false,
+        "evaluated_score_count": 0,
+        "message": "No evaluated anomaly scores available."
+    },
+    "sensor_quality": {
+        "temperature": {
+            "missing_values": 0,
+            "invalid_readings": 0,
+            "unique_values": 2
+        },
+        "humidity": {
+            "missing_values": 0,
+            "invalid_readings": 0,
+            "unique_values": 3
+        },
+        "mq135_raw": {
+            "missing_values": 0,
+            "invalid_readings": 0,
+            "unique_values": 3
+        }
+    },
+    "identity_validation": {
+        "identity_mismatches": 0,
+        "duplicate_node_timestamps": 0,
+        "identity_valid": true
+    },
+    "supervised_metrics": {
+        "accuracy": null,
+        "precision": null,
+        "recall": null,
+        "f1_score": null,
+        "reason": "Ground-truth anomaly labels are not available."
+    },
+    "overall_status": "EVALUATION_PENDING"
+}

@@ -1,0 +1,4 @@
+node_id,total_records,missing_sensor_values,duplicate_records,first_reading,last_reading,collection_span_minutes,temperature_unique,temperature_std,temperature_missing,humidity_unique,humidity_std,humidity_missing,mq135_raw_unique,mq135_raw_std,mq135_raw_missing,mq135_voltage_unique,mq135_voltage_std,mq135_voltage_missing,available_sensor_features,varying_sensor_features,node_status
+NODE_01,9,0,0,2026-12-09 17:47:56+05:30,2026-12-09 17:57:19+05:30,9.383333333333333,1,0.0,0,1,0.0,0,1,0.0,0,1,0.0,0,4,0,INSUFFICIENT_DATA_AND_NO_VARIATION
+NODE_02,9,0,0,2026-12-09 17:47:56+05:30,2026-12-09 17:57:19+05:30,9.383333333333333,1,0.0,0,1,0.0,0,1,0.0,0,1,0.0,0,4,0,INSUFFICIENT_DATA_AND_NO_VARIATION
+NODE_03,9,0,0,2026-12-09 17:47:57+05:30,2026-12-09 17:57:19+05:30,9.366666666666667,1,0.0,0,1,0.0,0,1,0.0,0,1,0.0,0,4,0,INSUFFICIENT_DATA_AND_NO_VARIATION

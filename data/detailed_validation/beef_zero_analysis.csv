@@ -1,0 +1,11 @@
+source,file,feature,zero_count,zero_percentage,minimum,maximum
+BEEF_ENOSE,beef_quality_4classes.csv,Temperature,1,0.005,0.0,33.2
+BEEF_ENOSE,beef_quality_4classes.csv,Humidity,1,0.005,0.0,90.1
+BEEF_ENOSE,beef_quality_4classes.csv,Mq-135,2425,11.65,0.0,547.0
+BEEF_ENOSE,beef_quality_4classes.csv,Mq-2,0,0.0,435.0,1702.0
+BEEF_ENOSE,beef_quality_4classes.csv,Mq-3,0,0.0,234.0,926.0
+BEEF_ENOSE,beef_quality_4classes.csv,Mq-4,1991,9.565,0.0,129.0
+BEEF_ENOSE,beef_quality_4classes.csv,Mq-5,0,0.0,1086.0,2347.0
+BEEF_ENOSE,beef_quality_4classes.csv,Mq-136,0,0.0,59.0,551.0
+BEEF_ENOSE,beef_quality_4classes.csv,Mq-137,0,0.0,359.0,922.0
+BEEF_ENOSE,beef_quality_4classes.csv,Mq-138,338,1.624,0.0,223.0

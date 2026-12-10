@@ -1,0 +1,35 @@
+IOT-FUNGAL DATA COMPATIBILITY REPORT
+=================================================================
+Warehouse records: 27
+Warehouse nodes: 3
+Synthetic records: 7200
+Synthetic scenarios: 30
+
+1. ENVIRONMENTAL FEATURE COMPARISON
+-----------------------------------------------------------------
+temperature: OVERLAP
+  Warehouse range: 22.2 to 22.6
+  Synthetic range: 19.30117703918351 to 34.43168660534564
+humidity: OVERLAP
+  Warehouse range: 48.0 to 54.0
+  Synthetic range: 28.198554454616545 to 92.53861562195053
+
+2. MQ135 COMPATIBILITY
+-----------------------------------------------------------------
+Synthetic model feature: mq135_response
+Warehouse features: mq135_raw and/or mq135_voltage
+STATUS: NOT DIRECTLY COMPATIBLE
+A calibration or validated feature transformation is required before using warehouse MQ135 readings.
+
+3. NODE DATA QUALITY
+-----------------------------------------------------------------
+NODE_01: 9 records | INSUFFICIENT_DATA
+NODE_02: 9 records | INSUFFICIENT_DATA
+NODE_03: 9 records | INSUFFICIENT_DATA
+
+4. INFERENCE DECISION
+-----------------------------------------------------------------
+Real warehouse inference using the synthetic model is currently BLOCKED.
+Reasons: MQ135 feature-scale mismatch and the need to validate real sensor inputs.
+Node anomaly detection remains a separate analysis.
+Synthetic predictions must not be reported as confirmed fungal presence.

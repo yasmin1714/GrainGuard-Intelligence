@@ -1,0 +1,13 @@
+feature,mean_absolute_shap_value
+Mq-135,2.5553777
+Mq-5,0.9691589
+Mq-4,0.8023156
+Temperature,0.39786586
+Mq-138,0.38635752
+Mq-3,0.36168078
+Humidity,0.3334636
+Mq-2,0.30428404
+Mq-137,0.2784868
+Mq-136,0.20578052
+temperature_zero_flag,0.0
+humidity_zero_flag,0.0

@@ -1,0 +1,1 @@
+timestamp,node_id,temperature,humidity,mq135_raw,classification,anomaly_score,model

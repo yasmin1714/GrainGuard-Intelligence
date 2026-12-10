@@ -1,0 +1,41 @@
+BEEF FRESHNESS PREPROCESSING REPORT
+=================================================================
+
+Original records: 20815
+Training records: 16652
+Testing records: 4163
+Original features: 12
+
+FEATURES USED:
+- Temperature
+- Humidity
+- Mq-2
+- Mq-3
+- Mq-4
+- Mq-5
+- Mq-135
+- Mq-136
+- Mq-137
+- Mq-138
+- temperature_zero_flag
+- humidity_zero_flag
+
+EXCLUDED COLUMNS:
+- sl no
+- minutes
+- class (target)
+- tvc (target leakage prevention)
+
+ZERO HANDLING:
+Temperature zeros flagged: 1
+Humidity zeros flagged: 1
+MQ zero readings preserved without replacement.
+
+IMPUTATION:
+Median imputation fitted on training data only.
+
+SPLIT:
+80% training, 20% testing.
+Stratified split, random_state=42.
+
+This is a beef freshness experiment, not fungal-risk classification.

@@ -1,0 +1,23 @@
+IOT-FUNGAL - STEP 19 WAREHOUSE MONITORING REPORT
+======================================================================
+
+Input records: 27
+Clean records: 27
+Removed records: 0
+Missing sensor values: 0
+Invalid sensor values: 0
+Duplicate node/timestamp records: 0
+
+NODE STATUS
+----------------------------------------------------------------------
+node_id  records  temperature_unique  humidity_unique  mq135_raw_unique  mq135_voltage_unique  missing_sensor_values  duplicate_records  median_interval_seconds  maximum_gap_seconds  gaps_over_2min collection_status      variation_status
+NODE_01        9                   1                1                 1                     1                      0                  0                     60.0                143.0               1 INSUFFICIENT_DATA NO_VARIATION_OBSERVED
+NODE_02        9                   1                1                 1                     1                      0                  0                     60.0                143.0               1 INSUFFICIENT_DATA NO_VARIATION_OBSERVED
+NODE_03        9                   1                1                 1                     1                      0                  0                     60.0                142.0               1 INSUFFICIENT_DATA NO_VARIATION_OBSERVED
+
+LIMITATIONS
+----------------------------------------------------------------------
+Constant sensor readings are not automatically sensor failures.
+No fungal classification or fungal diagnosis was performed.
+MQ135 raw readings have not been calibrated to the synthetic environmental model.
+Node health describes collection and data quality only.

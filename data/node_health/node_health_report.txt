@@ -1,0 +1,37 @@
+IOT-FUNGAL NODE HEALTH REPORT
+=================================================================
+Total records: 27
+Total nodes: 3
+
+NODE STATUS
+-----------------------------------------------------------------
+NODE_01: INSUFFICIENT_DATA_AND_NO_VARIATION
+  Records: 9
+  Varying sensor features: 0
+  Missing sensor values: 0
+  Duplicate records: 0
+NODE_02: INSUFFICIENT_DATA_AND_NO_VARIATION
+  Records: 9
+  Varying sensor features: 0
+  Missing sensor values: 0
+  Duplicate records: 0
+NODE_03: INSUFFICIENT_DATA_AND_NO_VARIATION
+  Records: 9
+  Varying sensor features: 0
+  Missing sensor values: 0
+  Duplicate records: 0
+
+COLLECTION GAP ANALYSIS
+-----------------------------------------------------------------
+node_id  timestamp_count  median_interval_seconds  maximum_gap_seconds  gap_count_over_2min
+NODE_01                9                     60.0                143.0                    1
+NODE_02                9                     60.0                143.0                    1
+NODE_03                9                     60.0                142.0                    1
+
+INTERPRETATION
+-----------------------------------------------------------------
+This analysis describes data availability and variation.
+It does not diagnose fungal contamination.
+Insufficient or constant readings are not proof that a
+sensor is faulty or that warehouse conditions are normal.
+No anomaly-detection model was fitted.

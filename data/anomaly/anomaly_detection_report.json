@@ -1,0 +1,33 @@
+{
+    "project": "IoT-Fungal Warehouse Monitoring",
+    "algorithm": "Isolation Forest",
+    "approach": "Node-wise unsupervised anomaly detection",
+    "generated_at": "2026-12-09T13:15:53.434424+00:00",
+    "total_records": 27,
+    "number_of_nodes": 3,
+    "evaluated_records": 0,
+    "total_anomalies": 0,
+    "minimum_samples_per_node": 20,
+    "contamination": 0.1,
+    "node_results": {
+        "NODE_01": {
+            "records": 9,
+            "status": "INSUFFICIENT_DATA",
+            "varying_features": [],
+            "anomalies": 0
+        },
+        "NODE_02": {
+            "records": 9,
+            "status": "INSUFFICIENT_DATA",
+            "varying_features": [],
+            "anomalies": 0
+        },
+        "NODE_03": {
+            "records": 9,
+            "status": "INSUFFICIENT_DATA",
+            "varying_features": [],
+            "anomalies": 0
+        }
+    },
+    "output_file": "E:\\projects\\IoTFungal\\data\\anomaly\\warehouse_anomaly_results.csv"
+}

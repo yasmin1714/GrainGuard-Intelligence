@@ -1,0 +1,4 @@
+node_id,records,temperature_unique,humidity_unique,mq135_raw_unique,mq135_voltage_unique,missing_sensor_values,duplicate_records,median_interval_seconds,maximum_gap_seconds,gaps_over_2min,collection_status,variation_status
+NODE_01,9,1,1,1,1,0,0,60.0,143.0,1,INSUFFICIENT_DATA,NO_VARIATION_OBSERVED
+NODE_02,9,1,1,1,1,0,0,60.0,143.0,1,INSUFFICIENT_DATA,NO_VARIATION_OBSERVED
+NODE_03,9,1,1,1,1,0,0,60.0,142.0,1,INSUFFICIENT_DATA,NO_VARIATION_OBSERVED

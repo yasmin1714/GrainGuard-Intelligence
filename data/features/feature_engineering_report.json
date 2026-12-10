@@ -1,0 +1,50 @@
+{
+    "project": "IoT-Fungal Warehouse Monitoring",
+    "task": "Unsupervised Anomaly Detection",
+    "total_records": 27,
+    "number_of_nodes": 3,
+    "node_distribution": {
+        "NODE_01": 9,
+        "NODE_02": 9,
+        "NODE_03": 9
+    },
+    "original_sensor_features": [
+        "temperature",
+        "humidity",
+        "mq135_raw"
+    ],
+    "engineered_features": [
+        "temperature",
+        "humidity",
+        "mq135_raw",
+        "temperature_delta",
+        "humidity_delta",
+        "mq135_raw_delta",
+        "temperature_rolling_mean",
+        "humidity_rolling_mean",
+        "mq135_raw_rolling_mean",
+        "temperature_rolling_std",
+        "humidity_rolling_std",
+        "mq135_raw_rolling_std"
+    ],
+    "total_model_features": 12,
+    "rolling_window": 3,
+    "rolling_method": "Previous readings only",
+    "node_specific_processing": true,
+    "identity_preserved": [
+        "node_id",
+        "blynk_node_id"
+    ],
+    "mq135_voltage_used_as_model_feature": false,
+    "zero_variance_features": [
+        "temperature_delta",
+        "humidity_delta",
+        "mq135_raw_delta",
+        "temperature_rolling_std",
+        "humidity_rolling_std",
+        "mq135_raw_rolling_std"
+    ],
+    "missing_feature_values": 0,
+    "feature_scaling": "Not applied",
+    "model_training": "Not performed"
+}

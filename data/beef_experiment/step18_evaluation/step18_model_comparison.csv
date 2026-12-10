@@ -1,0 +1,2 @@
+evaluation,train_records,test_records,accuracy,balanced_accuracy,macro_f1,weighted_f1
+Random Stratified,16652,4163,0.9971174633677636,0.9962726792584761,0.9956078427837479,0.9971216788764998
