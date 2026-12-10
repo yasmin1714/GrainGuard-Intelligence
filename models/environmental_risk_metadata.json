@@ -1,0 +1,25 @@
+{
+    "model_name": "XGBoost Environmental Risk Classifier",
+    "model_type": "synthetic_environmental_risk",
+    "training_records": 7200,
+    "scenario_count": 30,
+    "features": [
+        "temperature",
+        "humidity",
+        "mq135_response",
+        "temperature_delta",
+        "humidity_delta",
+        "mq135_response_delta",
+        "temperature_rolling_mean",
+        "humidity_rolling_mean",
+        "mq135_response_rolling_mean"
+    ],
+    "classes": [
+        "HIGH_RISK",
+        "LOW_RISK",
+        "MODERATE_RISK"
+    ],
+    "training_data": "synthetic_grain_mildew.csv",
+    "data_source": "SYNTHETIC_SIMULATION",
+    "validation_note": "Cross-validation metrics are synthetic-only. Real-world fungal-risk performance has not been established."
+}

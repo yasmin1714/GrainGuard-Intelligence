@@ -1,0 +1,30 @@
+{
+    "experiment": "Beef Freshness Classification",
+    "best_model": "XGBoost",
+    "selection_metric": "macro_f1",
+    "best_macro_f1": 0.9956078427837479,
+    "classes": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "features": [
+        "Temperature",
+        "Humidity",
+        "Mq-2",
+        "Mq-3",
+        "Mq-4",
+        "Mq-5",
+        "Mq-135",
+        "Mq-136",
+        "Mq-137",
+        "Mq-138",
+        "temperature_zero_flag",
+        "humidity_zero_flag"
+    ],
+    "training_records": 16652,
+    "testing_records": 4163,
+    "dataset": "Public beef e-nose dataset",
+    "not_for": "Warehouse fungal-risk prediction"
+}

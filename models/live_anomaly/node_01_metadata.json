@@ -1,0 +1,20 @@
+{
+    "node_id": "NODE_01",
+    "model": "Isolation Forest",
+    "baseline_count": 30,
+    "baseline_first_timestamp": "2026-12-09 12:17:56+00:00",
+    "baseline_last_timestamp": "2026-12-10 02:58:45+00:00",
+    "baseline_fingerprint": "d958a8321666954131615f9c7bb6f3325948b6eb4ec138d83fd5c0f149b8508d",
+    "features": [
+        "temperature",
+        "humidity",
+        "mq135_raw"
+    ],
+    "varying_features": [
+        "temperature",
+        "humidity",
+        "mq135_raw"
+    ],
+    "constant_features": [],
+    "contamination": 0.05
+}
